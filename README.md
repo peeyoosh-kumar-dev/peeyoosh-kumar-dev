@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Peeyoosh Kumar
 
-<!--
-**peeyoosh-kumar-dev/peeyoosh-kumar-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE student working towards a **Java backend engineering** internship.
 
-Here are some ideas to get you started:
+## What I'm doing right now
+- Learning Core Java, SQL and Spring Boot through a structured 12-week plan
+- Practicing DSA every day
+- Building REST API projects with authentication, a database and Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+Java | Spring Boot | Spring Data JPA | Spring Security | PostgreSQL/MySQL | Maven | Git | Docker | JUnit
+
+## Featured Work
+- [JavaForge](https://github.com/peeyoosh-kumar-dev/JavaForge): my Java backend code, DSA practice and SQL
+- Task Manager API (coming soon)
+- E-commerce Backend (coming soon)
+
+## Connect
+- LinkedIn: [peeyoosh-kumar](https://www.linkedin.com/in/peeyoosh-kumar)
+- Email: peeyoosh.engineer@gmail.com
